@@ -4,11 +4,6 @@ Basic ATM system with **Java** (JDK 17). No external libraries. No frameworks.
 
 This ATM system have 3 use cases : validate pin, withdraw ans request balance. 
 
- **Design summary**
-	 1. Uses cases
-	 2. CRC (Class Responsabilities Collaborators) cards
-	 3. Class diagram
-
 ## 1- Uses cases
 ### A - Validate PIN
 
