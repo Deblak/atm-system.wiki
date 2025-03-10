@@ -90,9 +90,11 @@ title: co.simplon.atmsystem
 classDiagram
 
     class Card {
+        -cardNumber: int
         -pin: int
-        +validate()
-        +unlock()
+        -unlockStatus: boolean
+        +Card()
+        +toString()
     }
 
     class Operation {
