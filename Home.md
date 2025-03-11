@@ -59,9 +59,9 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 2- CRC cards
 
-|AtmHardware                               |     |
-|------------------------------------------|-----|
-|ATM hardware services management for cash |     |
+|AtmHardware                      |     |
+|---------------------------------|-----|
+|ATM hardware management for cash |     |
 |**Behavior** <br> - Check available cash <br> - Verify jam cash|**Communication** <br> - Card <br> - Operation 
 ---
 |Card                           |     |
