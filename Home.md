@@ -84,7 +84,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 ![image](https://github.com/user-attachments/assets/a5d10237-1cc2-4f98-bf0d-3339dfb6536c)
 >Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
 
-#### Flow packages (not UML diagram)
+### 4- Flow packages
 
 ```mermaid
 ---
@@ -97,10 +97,16 @@ flowchart LR
     services -.-> utils;
     services -.-> entities;
 ```
-Package controllers (1 class): AtmController
-
-Package managers (1 class): AtmManager
-
 >Note: This visual is created with [Mermaid](https://mermaid.js.org/)
+
+Description:
+* Application: run the application (main)
+* AtmController (controllers): run interaction with the user (like a prompt manager)  -> used by Application
+* AtmManager (managers): manage services (called based on the user's choices in the menu)  -> used by AtmController
+* services: logic for each behaviors  -> used by AtmManager
+* entities: domain objects -> used by services
+* Utils: generic utility (and helpers), used for common tasks  -> used by services
+* UserInputs (utils): manage user input with Scanner, collect information for ATM actions  -> used by services
+
 
 
