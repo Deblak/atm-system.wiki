@@ -84,7 +84,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 ![image](https://github.com/user-attachments/assets/a5d10237-1cc2-4f98-bf0d-3339dfb6536c)
 >Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
 
-### 4- Flow packages
+## 4- Flow packages
 
 ```mermaid
 ---
