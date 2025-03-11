@@ -85,7 +85,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ```mermaid
 ---
-title: co.simplon.atmsystem
+title: co.simplon.atmsystem.entities
 ---
 classDiagram
 
@@ -108,15 +108,26 @@ classDiagram
         +getBalance()
     }
 
-    class HardwareService {
-        -availableCash: int
-        -jamStatus: boolean
-        +checkCash()
-        +checkJam()
+    class managers.AtmManager {
+        +pinRequest()
+        +menu()
+        +exit()
     }
 
-    Card -- HardwareService : 1..*
-    Operation -- AccountInfo : *..1
-    Operation -- HardwareService : *..1
+    Card ..> managers.AtmManager: CardService
+    Operation ..> managers.AtmManager: OperationService
+    Operation -- AccountInfo
 ```
+#### Flow responsibilities
+```mermaid
+---
+title: co.simplon.atmsystem
+---
+flowchart LR
+    Application -.-> AtmController;
+    AtmController -.-> AtmManager;
+    AtmManager -.-> package.services;
+    package.services -.-> package.utils;
+```
+
 
