@@ -81,47 +81,8 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 3- UML diagram
 
-![image](https://github.com/user-attachments/assets/147f854b-96e7-46cc-9d83-472970cc614d)
+![image](https://github.com/user-attachments/assets/f9032d7b-5d4e-47ff-ba22-adfee4b835ac)
 >Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
-
-```mermaid
----
-title: co.simplon.atmsystem.entities
----
-classDiagram
-    note "Getters and Setters are ominitted"
-
-    class Card {
-        -cardNumber: int
-        -pin: int
-        -unlockStatus: boolean
-        +Card()
-        +toString()
-    }
-
-    class Operation {
-        -amount: double
-        +Operation()
-    }
-
-    class Account {
-        -cardNumber: int
-        -balance: double
-        +Account()
-        +toString()
-    }
-
-    class HardwareService {
-        -availableCash: int
-        +HardwareService()
-        +toString()
-    }
-
-    Card 
-    HardwareService "1" o-- "0..*" Operation : Operation operation
-    Account "1" o-- "0..*" Operation : Operation operation
-```
->Note: This UML diagram is created with [Mermaid](https://mermaidjs.github.io/)
 
 #### Flow responsibilities
 ```mermaid
