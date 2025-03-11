@@ -81,10 +81,11 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 3- UML diagram
 
-![image](https://github.com/user-attachments/assets/4bfb201d-c869-45a7-9ae9-71c6b5c060ec)
+![image](https://github.com/user-attachments/assets/a5d10237-1cc2-4f98-bf0d-3339dfb6536c)
 >Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
 
 #### Flow packages (not UML diagram)
+
 ```mermaid
 ---
 title: co.simplon.atmsystem
@@ -92,9 +93,14 @@ title: co.simplon.atmsystem
 flowchart LR
     Application -.-> AtmController;
     AtmController -.-> AtmManager;
-    AtmManager -.-> package.services;
-    package.services -.-> package.utils;
-    package.services -.-> package.entities;
+    AtmManager -.-> services;
+    services -.-> utils;
+    services -.-> entities;
 ```
+Package controllers (1 class): AtmController
+
+Package managers (1 class): AtmManager
+
+>Note: This visual is created with [Mermaid](https://mermaid.js.org/)
 
 
