@@ -94,6 +94,7 @@ flowchart LR
     AtmController -.-> AtmManager;
     AtmManager -.-> package.services;
     package.services -.-> package.utils;
+    package.services -.-> package.entities;
 ```
 
 
