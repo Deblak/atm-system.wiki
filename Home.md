@@ -105,8 +105,8 @@ Description:
 * AtmManager (managers): manage services (called based on the user's choices in the menu)  -> used by AtmController
 * services: logic for each behaviors  -> used by AtmManager
 * entities: domain objects -> used by services
-* Utils: generic utility (and helpers), used for common tasks  -> used by services
-* UserInputs (utils): manage user input with Scanner, collect information for ATM actions  -> used by services
+* utils: generics utilities (and helpers)  -> used by services
+* UserInputs (utils): manage user input with Scanner -> used by services
 
 
 
