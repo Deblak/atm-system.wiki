@@ -118,8 +118,8 @@ classDiagram
     }
 
     Card 
-    HardwareService o-- Operation
-    AccountInfo o-- Operation
+    HardwareService "1" o-- "0..*" Operation : Operation operation
+    AccountInfo "1" o-- "0..*" Operation : Operation operation
 ```
 #### Flow responsibilities
 ```mermaid
