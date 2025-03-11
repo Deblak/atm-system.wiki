@@ -81,6 +81,9 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 3- UML diagram
 
+![image](https://github.com/user-attachments/assets/259fbddc-8e01-492e-91fd-dca4d9ff8593)
+>Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
+
 >Note: This UML diagram is created with [Mermaid](https://mermaidjs.github.io/)
 
 ```mermaid
@@ -108,15 +111,15 @@ classDiagram
         +getBalance()
     }
 
-    class managers.AtmManager {
-        +pinRequest()
-        +menu()
-        +exit()
+    class HardwareService {
+        -availableCash: int
+        +HardwareService()
+        +toString()
     }
 
-    Card ..> managers.AtmManager: CardService
-    Operation ..> managers.AtmManager: OperationService
-    Operation -- AccountInfo
+    Card 
+    HardwareService o-- Operation
+    AccountInfo o-- Operation
 ```
 #### Flow responsibilities
 ```mermaid
