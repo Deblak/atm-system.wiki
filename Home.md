@@ -91,6 +91,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 title: co.simplon.atmsystem.entities
 ---
 classDiagram
+    note "Getters and Setters are ominitted"
 
     class Card {
         -cardNumber: int
