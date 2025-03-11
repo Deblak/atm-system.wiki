@@ -72,11 +72,11 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 |Operation       |     |
 |----------------|-----|
 |Bank operations |     |
-|**Behavior** <br> - Withdraw <br> - Request balance|**Communication** <br> - AccountInfo <br> - HardwareService |
+|**Behavior** <br> - Request withdraw <br> - Request balance|**Communication** <br> - AccountInfo <br> - HardwareService |
 ---
-|AccountInfo    |     |
+|Account        |     |
 |---------------|-----|
-|Bank responses |     |
+|Account Bank responses |     |
 |**Behavior** <br> - Verify balance |**Communication** <br> - Operation |
 
 ## 3- UML diagram
@@ -103,13 +103,14 @@ classDiagram
 
     class Operation {
         -amount: double
-        +withdraw()
-        +requestBalance()
+        +Operation()
     }
 
-    class AccountInfo {
+    class Account {
+        -cardNumber: int
         -balance: double
-        +getBalance()
+        +Account()
+        +toString()
     }
 
     class HardwareService {
@@ -120,7 +121,7 @@ classDiagram
 
     Card 
     HardwareService "1" o-- "0..*" Operation : Operation operation
-    AccountInfo "1" o-- "0..*" Operation : Operation operation
+    Account "1" o-- "0..*" Operation : Operation operation
 ```
 #### Flow responsibilities
 ```mermaid
