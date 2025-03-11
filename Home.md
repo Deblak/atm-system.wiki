@@ -59,7 +59,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 2- CRC cards
 
-|HardwareService                           |     |
+|AtmHardware                               |     |
 |------------------------------------------|-----|
 |ATM hardware services management for cash |     |
 |**Behavior** <br> - Check available cash <br> - Verify jam cash|**Communication** <br> - Card <br> - Operation 
@@ -76,7 +76,7 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 ---
 |Account        |     |
 |---------------|-----|
-|Account Bank responses |     |
+|Account in bank|     |
 |**Behavior** <br> - Verify balance |**Communication** <br> - Operation |
 
 ## 3- UML diagram
