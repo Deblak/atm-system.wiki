@@ -81,10 +81,8 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 
 ## 3- UML diagram
 
-![image](https://github.com/user-attachments/assets/259fbddc-8e01-492e-91fd-dca4d9ff8593)
+![image](https://github.com/user-attachments/assets/147f854b-96e7-46cc-9d83-472970cc614d)
 >Note: This UML diagram is created with [VisualParadigm](https://online.visual-paradigm.com)
-
->Note: This UML diagram is created with [Mermaid](https://mermaidjs.github.io/)
 
 ```mermaid
 ---
@@ -123,6 +121,8 @@ classDiagram
     HardwareService "1" o-- "0..*" Operation : Operation operation
     Account "1" o-- "0..*" Operation : Operation operation
 ```
+>Note: This UML diagram is created with [Mermaid](https://mermaidjs.github.io/)
+
 #### Flow responsibilities
 ```mermaid
 ---
