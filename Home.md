@@ -67,17 +67,17 @@ This ATM system have 3 use cases : validate pin, withdraw ans request balance.
 |Card                           |     |
 |-------------------------------|-----|
 |Unlock and access bank account |     |
-|**Behavior** <br> - Validate PIN <br> - Unlock card|**Communication** <br> - HardwareService <br> --- |
+|**Behavior** <br> - Validate PIN <br> - Unlock card|**Communication** <br> --- <br> --- |
 ---
 |Operation       |     |
 |----------------|-----|
 |Bank operations |     |
-|**Behavior** <br> - Withdraw <br> - Request balance|**Communication** <br> - AccountInfo <br> --- |
+|**Behavior** <br> - Withdraw <br> - Request balance|**Communication** <br> - AccountInfo <br> - HardwareService |
 ---
 |AccountInfo    |     |
 |---------------|-----|
 |Bank responses |     |
-|**Behavior** <br> - Verify balance<br>- Get balance |**Communication** <br> - Operation <br> --- |
+|**Behavior** <br> - Verify balance |**Communication** <br> - Operation |
 
 ## 3- UML diagram
 
